@@ -1,0 +1,35 @@
+body {
+    padding: 15px 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(62, 62, 62);
+    font-size: 1em;
+    line-height: 1.5;
+    background-color: rgb(255, 255, 255);
+}
+h1, h2, h3, dfn {
+   color: black;
+}
+h1, h2 {
+    font-family: 'Times New Roman', Times, serif;
+}
+h1 {
+    text-align: center;
+}
+h2 {
+    border-bottom: 1px solid rgb(174, 174, 174);
+}
+dfn {
+    font-style: normal;
+}
+ul {
+    list-style-image: url("img/tick.png");
+}
+ol {
+    list-style-type: lower-latin;
+}
+ol.tick {
+    list-style-image: url(img/tick.png);
+}
+dt {
+    font-weight: bold;
+}
